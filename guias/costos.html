@@ -8,6 +8,7 @@
   <link rel="icon" href="../assets/logo.svg">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="guias.css">
+<script defer src="../js/calculadora.js"></script>
 </head>
 <body>
   <main class="guide">
@@ -28,6 +29,7 @@
 <p>Preparar un ramo cuesta S/ 35. Si lo vendes a S/ 55, cada ramo aporta S/ 20. Con S/ 600 de costos fijos al mes y si vendes solo ese modelo, necesitas <strong>30 ramos</strong> para cubrir tus costos. Si bajas el precio a S/ 50, necesitarías <strong>40 ramos</strong>.</p></aside>
 <h2>3. Contrasta el precio con tus ventas reales</h2>
 <p>Compara con productos equivalentes en tamaño, acabado y entrega. Si el volumen necesario está por encima de lo que sueles vender, revisa el tamaño, los costos o el precio. Si vendes varios productos, usa el ejemplo como referencia y revisa cómo aporta cada uno.</p>
+<div class="resource-block" id="calculadora"><h2>Calculadora de costos y precios</h2><p>Prueba distintos precios y cantidades de venta. Los valores iniciales son un ejemplo de florería; cámbialos por los de tu negocio.</p><form id="cost-form" class="calc-form"><div class="calc-fields"><label for="materiales">Materiales por unidad (S/)<input id="materiales" type="number" min="0" step="0.01" value="25" required inputmode="decimal"></label><label for="mano">Mano de obra por unidad (S/)<input id="mano" type="number" min="0" step="0.01" value="8" required inputmode="decimal"></label><label for="otros">Otros costos variables por unidad (S/)<input id="otros" type="number" min="0" step="0.01" value="2" required inputmode="decimal"></label><label for="fijos">Costos fijos mensuales (S/)<input id="fijos" type="number" min="0" step="0.01" value="600" required inputmode="decimal"></label><label for="precio">Precio de venta (S/)<input id="precio" type="number" min="0" step="0.01" value="55" required inputmode="decimal"></label><label for="unidades">Ventas estimadas al mes (unidades)<input id="unidades" type="number" min="0" step="1" value="50" required inputmode="numeric"></label></div><div class="calc-results" aria-live="polite"><div><span>Costo variable unitario</span><output id="variable">S/ 35,00</output></div><div><span>Aporte por unidad</span><output id="aporte">S/ 20,00</output></div><div><span>Punto de equilibrio</span><output id="equilibrio">30 unidades</output></div><div><span>Ganancia mensual estimada</span><output id="ganancia">S/ 400,00</output></div></div><p id="calc-warning" role="status" class="tool-note" hidden></p><button type="reset" class="tool-button secondary">Restablecer ejemplo</button></form><p class="tool-note">Estimación para un solo producto, antes de impuestos y otros gastos no registrados. No representa una garantía de rentabilidad.</p><noscript><p>Activa JavaScript para utilizar la calculadora. También puedes usar las fórmulas de la guía.</p></noscript></div>
     <a class="back" href="../index.html#guias">← Volver a las guías</a>
   </main>
 </body>

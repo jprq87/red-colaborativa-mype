@@ -96,3 +96,11 @@ footer img{background:white;padding:4px;border-radius:12px}
  .actions a{font-size:14px;padding:0 6px;gap:6px}
  #red article{padding:16px}
 }
+
+/* Directorio y accesos a herramientas */
+#red .experience{grid-column:1/-1;border-top:1px solid var(--line);margin-top:7px;padding-top:12px;font-size:14px;color:var(--text)}
+#red .experience b{color:var(--ink)}
+#red .experience ul{list-style:none;padding:0;margin:8px 0 0;display:flex;gap:6px;flex-wrap:wrap}
+#red .experience li{background:var(--bg);color:var(--ink);border-radius:7px;padding:4px 8px;font-size:13px;line-height:1.4}
+.quick-tools{margin-top:24px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#daf1e9;display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.quick-tools>div{flex:1 1 220px}.quick-tools p{margin-top:4px}.quick-tools a{color:var(--green);background:white;border:1px solid #a9c9c1;border-radius:9px;padding:11px 14px;font-size:14px;min-height:44px}.quick-tools a:hover{background:#f5faf7;text-decoration:underline}

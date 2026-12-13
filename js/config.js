@@ -1,8 +1,8 @@
-// Para publicar, cambia el estado a 'published' e indica la ruta local real.
+// Guías de la biblioteca
 const guias = {
-  G01: {status: 'pending', url: null},
-  G02: {status: 'pending', url: null},
-  G03: {status: 'pending', url: null},
-  G04: {status: 'pending', url: null},
-  G05: {status: 'pending', url: null}
+  G01: {status: 'published', url: 'guias/logistica.html'},
+  G02: {status: 'published', url: 'guias/turismo.html'},
+  G03: {status: 'published', url: 'guias/ventas.html'},
+  G04: {status: 'published', url: 'guias/costos.html'},
+  G05: {status: 'published', url: 'guias/finanzas.html'},
 };

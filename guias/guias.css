@@ -1,0 +1,106 @@
+.guide {
+  width: min(90%, 740px);
+  margin-inline: auto;
+  padding-block: 20px 48px;
+  overflow-wrap: break-word;
+}
+
+.guide a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.guide a:hover {
+  color: var(--ink);
+}
+
+.guide .back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.guide-heading {
+  margin-top: 16px;
+  padding: clamp(20px, 5vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #daf1e9;
+}
+
+.guide h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+}
+
+.guide-heading p {
+  margin-top: 14px;
+  font-size: 18px;
+}
+
+.guide h2 {
+  margin-top: 30px;
+  font-size: clamp(22px, 3vw, 27px);
+  letter-spacing: -.03em;
+  text-wrap: wrap;
+}
+
+.guide ul {
+  margin-block: 10px 0;
+  padding-inline-start: 1.25em;
+}
+
+.guide li + li {
+  margin-top: 6px;
+}
+
+.guide strong {
+  color: var(--ink);
+  font-size: inherit;
+}
+
+.guide aside, .guide .takeaway {
+  margin-block: 24px;
+  padding: 18px 20px;
+  border-radius: 12px;
+}
+
+.guide aside {
+  border-inline-start: 4px solid #d89526;
+  background: #fff2d8;
+}
+
+.guide .takeaway {
+  border-inline-start: 4px solid var(--green);
+  background: #e8f5ef;
+}
+
+.guide aside h2, .guide .takeaway h2 {
+  margin-top: 0;
+  font-size: 21px;
+}
+
+.guide .formula {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e8f5ef;
+}
+
+.guide .reference {
+  font-size: 15px;
+}
+
+.guide .reference a {
+  display: inline-block;
+  padding-block: 10px;
+}
+
+@media print {
+  .guide { width: 100%; padding: 0; }
+  body, .guide .guide-heading, .guide aside, .guide .takeaway, .guide .formula { background: white; }
+  .guide .back { display: none; }
+  .guide h1, .guide h2 { break-after: avoid; }
+  .guide aside, .guide .takeaway { break-inside: avoid; }
+}
